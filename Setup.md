@@ -1,3 +1,5 @@
+[Video of this process](http://i.venner.io/2018-01-22_12-13-21.webm) _v2.3_
+
 1. Download a version from the [releases page](https://github.com/WilliamVenner/XMR-Stak-GUI/releases) and put it wherever you like.
 2. Open the application as an administrator
 3. Click the "Config" dropdown at the top
